@@ -1,17 +1,57 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-<title>Employee Directory</title>
+    <title>Employee Directory</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f4f6f9;
+        }
+
+        h1 {
+            color: #1f4e79;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 60%;
+            background: white;
+        }
+
+        th {
+            background: #1f4e79;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+    </style>
 </head>
+
 <body>
 
 <h1>Employee Directory</h1>
 
-<ul>
-{% for emp in employees %}
-<li>{{ emp.name }} - {{ emp.dept }}</li>
-{% endfor %}
-</ul>
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Department</th>
+    </tr>
+
+    {% for emp in employees %}
+    <tr>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.dept }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
 
 </body>
 </html>
